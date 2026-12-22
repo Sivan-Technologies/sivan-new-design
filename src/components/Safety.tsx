@@ -58,7 +58,7 @@ export default function Safety() {
 <details  open><summary>A wallet for every user<svg  width="24"  height="24"><use  href="#plus" /></svg></summary><p>Your funds are never pooled with anyone else’s. Sending needs your PIN and an extra check.</p></details>
 <details><summary>Every movement is recorded<svg  width="24"  height="24"><use  href="#plus" /></svg></summary><p>Each credit, payout and reversal in local currency has its own reference, so any payment can be traced.</p></details>
 <details><summary>Money moves when the work is approved<svg  width="24"  height="24"><use  href="#plus" /></svg></summary><p>Milestones release after the other side approves, or after a documented dispute review of the delivery evidence.</p></details>
-<details><summary>Failed payouts come back<svg  width="24"  height="24"><use  href="#plus" /></svg></summary><p>If a payout or bill payment fails, it reverses automatically.</p></details>
+<details><summary>Failed payouts come back<svg  width="24"  height="24"><use  href="#plus" /></svg></summary><p>When a payout or bill payment is confirmed failed or reversed by the provider, funds return automatically to your balance.</p></details>
 </div></div>
 <div  className="kolo"><img  src={kolo}  alt="Supported coins: USDC, USDT, Ethereum, Stellar, Celo, Base, Arbitrum, Solana, Starknet and Arc, sliding down a chute into a savings box" /><canvas  id="coins"  width="975"  height="1219"  aria-hidden="true"></canvas></div></div></section>
   );

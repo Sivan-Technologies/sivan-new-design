@@ -17,8 +17,8 @@ export default function Partners() {
   }, []);
 
   return (
-<section  className="partners"  aria-label="Partners"><p>Wallets, payments and payouts run with</p><div  className="belt"><ul  id="belt">
-<li><b>Privy</b><span>Wallet infrastructure</span></li><li><b>Nomba</b><span>Payments</span></li><li><b>9PSB</b><span>Banking</span></li><li><b>Centiiv</b><span>Liquidity</span></li><li><b>Breet</b><span>Liquidity</span></li><li><b>Textile FX</b><span>On-chain FX</span></li><li><b>IdentifyOrg</b><span>Identity checks</span></li>
+<section  className="partners"  aria-label="Rails and infrastructure"><p>Rails &amp; infrastructure powering Sivan</p><div  className="belt"><ul  id="belt">
+<li><b>Arc</b><span>USDC clearing hub</span></li><li><b>Circle CCTP V2</b><span>Cross-chain USDC</span></li><li><b>Privy</b><span>Wallet infrastructure</span></li><li><b>Nomba</b><span>Local payments</span></li><li><b>9PSB</b><span>Banking rail</span></li><li><b>Centiiv</b><span>Settlement liquidity</span></li><li><b>Textile FX</b><span>On-chain FX</span></li><li><b>IdentifyOrg</b><span>Identity checks</span></li>
 </ul></div></section>
   );
 }
