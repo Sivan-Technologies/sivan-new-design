@@ -316,3 +316,6 @@ body{font-size:17px}
 .lp-fine{margin-top:26px;padding-top:18px;border-top:1px solid rgba(185,211,218,.2);font-size:13px;color:var(--soft)}
 .lp-fine b{color:var(--pale)}
 .lp-fine a{color:var(--pale)}
+
+.nav-login{white-space:nowrap}
+@media (max-width:980px){.nav-login{display:none}}
