@@ -41,7 +41,7 @@ export default function Hero() {
 <h1>Get paid from anywhere. Withdraw where you live.</h1>
 <p  className="lead">Agree the job on WhatsApp or Telegram. Your client pays in USDC or USDT. You withdraw to your bank account, wallet or mobile money.</p>
 <div  className="cta"><a  className="btn"  href="https://wa.me/message/GGKZ6SJCZT67K1"  target="_blank"  rel="noopener"><svg  width="22"  height="22"><use  href="#chat" /></svg>Start on WhatsApp</a><a  className="btn line"  href="https://t.me/SivanAi_bot"  target="_blank"  rel="noopener">Start on Telegram</a></div>
-<small>No app to download. No seed phrase. Live in Nigeria and Ghana.</small>
+<small>No app to download. No seed phrase. Live in Nigeria and Ghana. <a  href="https://app.sivantech.online"  target="_blank"  rel="noopener"  style={{textDecoration:'underline',textUnderlineOffset:'3px',marginLeft:'6px'}}>Open Web App →</a></small>
 </div>
 <div  className="road"  id="road"  role="img"  aria-label="A sample payment moving along the Sivan route: agreed in chat, client pays, funds locked, sent to your bank.">
 <svg  className="rib"  viewBox="0 0 620 820"  aria-hidden="true"><path  className="r"  d="M2400 -171L980 -70C560 -40 100 40 100 290C100 490 520 420 520 620C520 770 330 830 120 980L-580 1480" /><path  className="d"  id="route"  d="M2400 -171L980 -70C560 -40 100 40 100 290C100 490 520 420 520 620C520 770 330 830 120 980L-580 1480" /></svg>
